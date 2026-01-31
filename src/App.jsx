@@ -4,7 +4,8 @@ import Agence from './pages/Agence'
 import Projects from './pages/Projects'
 import Navbar from './components/Navigation/Navbar'
 import FullScreenNav from './components/Navigation/FullScreenNav'
-
+import Content from './pages/Content'
+import BlogSection from './pages/Blog'
 
 const App = () => {
   return (
@@ -13,8 +14,10 @@ const App = () => {
       <FullScreenNav />
       <Routes>
         <Route path='/' element={<Home />} />
-        <Route path='/agence' element={<Agence />} />
-        <Route path='/projects' element={<Projects />} />
+        <Route path='/agency' element={<Agence />} />
+        <Route path='/project' element={<Projects />} />
+        <Route path='/contact' element={<Content />} />
+        <Route path='/blog' element={<BlogSection />} />
       </Routes>
     </div>
   )
